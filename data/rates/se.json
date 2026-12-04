@@ -1,7 +1,7 @@
 {
   "market": "se",
   "updated": "2026-12-04",
-  "snittranta_period": "oktober 2026",
+  "snittranta_period": "november 2026",
   "manual_updated": "2026-06-08",
   "manual_period": "april–maj 2026",
   "note": "Listränta = annonserad ränta före rabatt. Snittränta = vad bankens kunder i genomsnitt fick under perioden (Finansinspektionens månadsrapportering, publiceras 5 arbetsdagar efter månadsslut). Banker som publicerat senare data kan ha sitt eget `snitt_period`-fält. Skuldkvotstak (DTI cap) är en intern bankregel — det finns inget lagstadgat tak sedan skärpta amorteringskravet togs bort 2026-04-01. Källor: respektive banks officiella sida (länkad per rad), kompletterat med compricer.se/borantor/.",
@@ -141,16 +141,16 @@
       "source": "https://www.swedbank.se/privat/boende-och-bolan/bolanerantor.html",
       "type": "storbank",
       "snitt": {
-        "3m": 2.68,
-        "1y": 3.08,
+        "3m": 2.85,
+        "1y": 3.09,
         "2y": 3.47,
-        "3y": 3.34,
-        "4y": 3.69,
-        "5y": 3.75,
-        "6y": 3.91,
-        "7y": 3.8,
-        "8y": 3.93,
-        "10y": 3.99
+        "3y": 3.35,
+        "4y": 3.67,
+        "5y": 3.74,
+        "6y": 3.93,
+        "7y": 3.86,
+        "8y": 3.99,
+        "10y": 4.09
       },
       "list": {
         "3m": 4.14,
@@ -170,7 +170,7 @@
         "short_label": "Skuldkvot ca 4,5×",
         "details": "Swedbanks generella regel är 4,5× bruttoinkomst per år. KALP-kalkylränta ca 6,4%. Räntan förhandlas individuellt. Fastighetsbyrån (Swedbank-ägd mäklare) hänvisar till Swedbanks räntor."
       },
-      "snitt_period": "2026-10",
+      "snitt_period": "2026-11",
       "fetched": "2026-12-04"
     },
     {
