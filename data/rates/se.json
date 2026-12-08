@@ -1,6 +1,6 @@
 {
   "market": "se",
-  "updated": "2026-12-04",
+  "updated": "2026-12-08",
   "snittranta_period": "november 2026",
   "manual_updated": "2026-06-08",
   "manual_period": "april–maj 2026",
@@ -171,20 +171,20 @@
         "details": "Swedbanks generella regel är 4,5× bruttoinkomst per år. KALP-kalkylränta ca 6,4%. Räntan förhandlas individuellt. Fastighetsbyrån (Swedbank-ägd mäklare) hänvisar till Swedbanks räntor."
       },
       "snitt_period": "2026-11",
-      "fetched": "2026-12-04"
+      "fetched": "2026-12-08"
     },
     {
       "name": "Handelsbanken",
       "source": "https://www.handelsbanken.se/sv/privat/bolan/bolanerantor",
       "type": "storbank",
       "snitt": {
-        "3m": 2.7,
-        "1y": 3.17,
-        "2y": 3.5,
-        "3y": 3.5,
-        "5y": 4,
-        "8y": 4.08,
-        "10y": 4.28
+        "3m": 2.79,
+        "1y": 3.24,
+        "2y": 3.48,
+        "3y": 3.49,
+        "5y": 3.92,
+        "8y": 4.21,
+        "10y": 4.24
       },
       "list": {
         "3m": 4.19,
@@ -201,8 +201,8 @@
         "short_label": "Inget skuldkvotstak",
         "details": "Inget formellt skuldkvotstak — bedömer betalförmåga helhetligt via KALP (kalkylränta 6,0%). Räntan förhandlas; rabattnivå beror på belåningsgrad, övriga engagemang hos banken och förhandling."
       },
-      "snitt_period": "2026-10",
-      "fetched": "2026-12-04"
+      "snitt_period": "2026-11",
+      "fetched": "2026-12-08"
     },
     {
       "name": "SBAB",
@@ -235,7 +235,7 @@
         "details": "Inget formellt skuldkvotstak — KALP avgör. Räntan baseras helt på belåningsgrad utan individuell förhandling. Snitt- och listränta ligger nära varandra (mindre rabattmånd än storbankerna). Extra rabatt för energiklass A/B."
       },
       "snitt_period": "2026-11",
-      "fetched": "2026-12-04"
+      "fetched": "2026-12-08"
     },
     {
       "name": "Länsförsäkringar",
@@ -294,7 +294,7 @@
         "short_label": "Inget skuldkvotstak",
         "details": "Inget formellt skuldkvotstak — bedömer betalförmåga helhetligt. KALP-kalkylränta 6,0%. Rabatt baseras på lånets storlek, bostadens värde och övriga bankengagemang (sparande, pension, andra lån)."
       },
-      "fetched": "2026-12-04"
+      "fetched": "2026-12-08"
     },
     {
       "name": "Ikano Bank",
